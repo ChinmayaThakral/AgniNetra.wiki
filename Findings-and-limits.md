@@ -15,13 +15,17 @@ The numbers below are produced by scripts in this repository; `scripts/verify_pu
 - Weak labels come from maps and are not ground truth.
 - The INSAT-3DS detector has no independent validation yet; its corroboration rate against the polar record is shown beside every geostationary figure.
 - Conformal coverage is below its nominal level on held out groups, because a spatially blocked split breaks the exchangeability conformal prediction assumes. The console shows both numbers.
+- The INSAT-3DS detector as configured is a daytime instrument: 1.34 percent of its detections fall between 19:00 and 06:00, so it cannot follow flares.
+- Each geostationary window is three days in one season: a snapshot, not a trend.
+- No detection has been verified on the ground.
 - Wildfire is not a class: no weak label rule produces it.
 
 ## Not measured yet
 
-These are open research tasks, each tracked as an issue:
+These are open research tasks, each tracked as an issue and listed on the [[Roadmap|Roadmap]]:
 
-- INSAT-3DS contextual thresholds scored as a baseline against the held out groups.
-- A foundation model probe with enough imagery to support the flare class.
-- The diurnal shift from 2020 to 2024, which needs the 2020 record ingested.
-- A model of where the reference maps are complete.
+- INSAT-3DS contextual thresholds scored as baseline B3 against the held out groups, #1.
+- Baseline B4, a foundation model probe on Sentinel-2 pictures, which needs about 45 GB of imagery, #32.
+- The diurnal shift from 2020 to 2024, which needs the 2020 record ingested, #2.
+- A model of where the reference maps are complete, #3.
+- KAALCHAKRA, the planned model of how fires recur at one place, and the flare kernel family. Neither can be estimated from the polar record, which samples each place at a few fixed moments of the day; both wait on a geostationary detector that works at night, #31.

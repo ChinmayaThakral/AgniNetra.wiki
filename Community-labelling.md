@@ -7,7 +7,7 @@ Some places burn again and again, yet no registry of plants, mines or flares exp
 A label is only useful if the person giving it can read satellite pictures. So Swipe opens in two steps:
 
 1. **Sign in with Google.** Only the confirmed email address is kept, so each label is one person's and nobody can vote twice.
-2. **Qualify.** Solve 10 Heatle rounds within 4 clues each. The rounds are sites whose type a public registry confirms, dealt one clue at a time by the server, each at most once per person. Their answers are stored only as HMACs, so the public code does not give them away, and clue values are rounded so they cannot be looked up.
+2. **Qualify.** In the Heatle tab, under the daily puzzle, the **Unlock Swipe** card deals the qualifying rounds: solve 10 within 4 clues each. The Swipe tab shows the progress and links back. The rounds are sites whose type a public registry confirms, dealt one clue at a time by the server, each at most once per person. Their answers are stored only as HMACs, so the public code does not give them away, and clue values are rounded so they cannot be looked up.
 
 ## Labelling
 
