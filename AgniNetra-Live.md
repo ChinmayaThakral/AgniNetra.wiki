@@ -2,7 +2,7 @@
 
 <https://agninetra.chinmayathakral.com>
 
-Live turns each evening's satellite record into something anyone can read and play with. It rebuilds every 30 minutes from 16:37 to 21:37 IST and once more at 23:37. A day switcher in the header opens today and the two evenings before, and every card follows the evening chosen: it says today, yesterday or the date. Before the first build of the day, Today shows greyed with the time it arrives.
+Live turns each evening's satellite record into something anyone can read and play with. It rebuilds every 30 minutes from 16:37 to 21:37 IST and once more at 23:37. A day switcher in the header opens today and the three evenings before, and every card follows the evening chosen: it says today, yesterday or the date. Before the first build of the day, Today shows greyed with the time it arrives.
 
 ## Who saw the evening's fires
 

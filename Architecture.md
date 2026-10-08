@@ -39,6 +39,14 @@ Next.js with MapLibre. Static: it parses the exported JSON through zod and runs 
 ## Live
 
 - `apps/live/pipeline`: builds each evening's feed from FIRMS and the project's INSAT-3DS detector, aggregated to 0.1 degree cells, validated before it is written.
-- `apps/live/serve.py`: a standard library HTTP server that serves the app, rebuilds the feed every 30 minutes in the evening, sends strict security headers and logs no requests.
+- `apps/live/serve.py`: a standard library HTTP server that serves the app, rebuilds the feed every 30 minutes from 16:37 to 21:37 IST and at 23:37, sends a content policy that allows only the site's own scripts, marks API responses no-store, and logs no requests.
 - `apps/live/community.py`: Google sign in, qualifying rounds, community labels and data sync, in one SQLite file.
 - `apps/live/web`: Vite and strict TypeScript, no framework, every input parsed with zod.
+
+## Hosting
+
+Both apps run on the owner's Dokploy server, each deployed from its own branch on every push. The console is built by Nixpacks from the root `nixpacks.toml` and serves at <https://agninetra-console.chinmayathakral.com>. Live is one Docker container from the root `Dockerfile`, at <https://agninetra.chinmayathakral.com>, with `/app/data` on a persistent volume for the feed history and the community database.
+
+## Checks
+
+Every push runs the research checks (`ci.yml`) or the Live checks (`live.yml`), and CodeQL scans the Python and TypeScript. Dependabot opens pull requests only for dependencies with a security advisory.

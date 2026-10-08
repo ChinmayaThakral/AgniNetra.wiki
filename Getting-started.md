@@ -33,7 +33,7 @@ cd apps/live/web && npm ci && npm run build && cd ../../..
 uv run python -m apps.live.serve --no-build
 ```
 
-Building the evening feed needs `FIRMS_MAP_KEY`, `MOSDAC_USERNAME` and `MOSDAC_PASSWORD` in `.env`; copy `.env.example`. Community labelling needs `GOOGLE_CLIENT_ID`, a Google OAuth web client whose authorised redirect URI is the site's root, and `QUALIFY_SECRET`, a random string of at least 32 characters. Without them that part of the app says it is switched off.
+Building the evening feed needs `FIRMS_MAP_KEY`, `MOSDAC_USERNAME` and `MOSDAC_PASSWORD` in `.env`; copy `.env.example`. Community labelling needs `GOOGLE_CLIENT_ID`, a Google OAuth web client whose authorised redirect URI is the site's root, and `QUALIFY_SECRET`, a random string of at least 32 characters. Without them that part of the app says it is switched off. If the qualifying answers do not verify under the secret, the server keeps labelling off and logs why. See `apps/live/README.md` for the API, deployment and how community labels are decided.
 
 ## The dataset
 
